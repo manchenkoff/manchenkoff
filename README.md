@@ -56,17 +56,17 @@ You can find me as a mentor on [MentorCruise](https://mentors.to/manchenkoff), f
 <p>
   <img 
       align="left" 
-      src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=manchenkoff&show_icons=true&locale=en&theme=transparent" 
+      src="https://github-stats-extended.vercel.app/api?username=manchenkoff&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&disable_animations=true&theme=dark_github" 
       alt="manchenkoff"
-      width="300" />
+      width="500" />
 </p>
 
 <p>&nbsp;
   <img 
       align="center" 
-      src="https://github-readme-stats-eight-theta.vercel.app/api?username=manchenkoff&show_icons=true&locale=en&theme=transparent" 
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=manchenkoff&hide_title=true&langs_count=4&disable_animations=true&theme=dark_github" 
       alt="manchenkoff"
-      width="500"/>
+      width="260"/>
 </p>
 
 <p>&nbsp;
